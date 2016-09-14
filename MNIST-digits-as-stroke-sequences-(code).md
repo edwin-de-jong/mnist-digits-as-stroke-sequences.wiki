@@ -10,7 +10,7 @@ Thresholded:
 Thinned:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-thinned.png) 
 
-Sequence (positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-sequence.png" width="200">
+Sequence (positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-sequence.png)
 
 |dx|dy|eos|eod|
 |---:|:----:|:---|:---|
@@ -38,7 +38,7 @@ Thresholded:
 Thinned:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-thinned.png) 
 
-[Sequence](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-58-inputdata.txt) : ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-sequence.png")
+[Sequence](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-58-inputdata.txt) : ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-sequence.png)
 
 The data set aims to provide a consistent set of sequences, meaning that similar images should result in similar sequences. The choices made by the algorithm will sometimes differ from the choices made by humans who write digits; training sequence 58 provides an example.
 After the downward and rightward stroke, the TSP algorithm prefers to continue with the downward stroke, and then draw the remaining upper part of the rightmost line in the upward direction. Most humans would probably stop instead, and draw the rightmost line as a single stroke in one go. This reflects differences in the criteria or preferences that are optimized in selecting between different options. For the purpose of providing a consistent data set for sequence learning, any set of criteria used to guide these choices could be used in principle, as long the choices are made consistently and as long as the complexity of the resulting sequences is minimized. 
