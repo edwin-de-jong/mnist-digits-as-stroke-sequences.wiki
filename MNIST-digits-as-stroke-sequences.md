@@ -1,7 +1,7 @@
 ## Summary
 Code project to transform the well known [MNIST](http://yann.lecun.com/exdb/mnist/) handwritten digit images to sequences of pen strokes, in order to obtain a benchmark data set for sequence learning. 
 
-The resulting dataset, containing sequences for all 60000 MNIST training images and 10000 test images, is available for direct download [here](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data).
+The resulting dataset, containing sequences for all 60000 MNIST training images and 10000 test images, is available for download [here](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/wiki/MNIST-digits-stroke-sequence-data).
 
 Input image (MNIST training image no. 13):
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-input.png)
